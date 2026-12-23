@@ -1,1 +1,7 @@
-
+{
+  "software": "GamblingPro",
+  "demo_global_estado": "activa", 
+  "demo_max_sorteos": 0,
+  "demo_horas_limite": 0,
+  "maquinas": {"8DB4AD72F69F": "activa"}
+}
